@@ -7,7 +7,7 @@ stack:
 status: 公开仓库
 href: https://github.com/ChaoJueAMeng/NotiAsk
 readme: https://github.com/ChaoJueAMeng/NotiAsk/blob/main/README.md
-order: 2
+order: 4
 featured: true
 ---
 
