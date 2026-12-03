@@ -9,8 +9,7 @@ stack:
 status: 已上线
 href: https://zzz.icue.fyi
 readme: private
-order: 3
-featured: true
+order: 9
 ---
 
 # 绝区零画廊

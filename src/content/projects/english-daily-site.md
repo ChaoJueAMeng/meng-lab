@@ -9,8 +9,7 @@ stack:
 status: 已上线
 href: https://eng.icue.fyi
 readme: private
-order: 2
-featured: true
+order: 8
 ---
 
 # 英语日课

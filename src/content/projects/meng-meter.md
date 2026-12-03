@@ -7,7 +7,7 @@ stack:
 status: 公开仓库
 href: https://github.com/ChaoJueAMeng/meng-meter/releases
 readme: https://github.com/ChaoJueAMeng/meng-meter/blob/master/README.md
-order: 5
+order: 3
 ---
 
 # Meng meter
