@@ -1,6 +1,6 @@
 ---
 title: NotiAsk
-summary: 通过 Android 通知栏 Direct Reply 直接向 AI 提问，不必先打开聊天应用。
+summary: 通过 Android 通知栏 Direct Reply 直接向 AI 提问，不用切出当前应用。
 stack:
   - Kotlin
   - Android
@@ -11,23 +11,9 @@ order: 2
 featured: true
 ---
 
-<div align="center">
-
-# NotiAsk
-AI 不应该总藏在 App 里。
-### NotiAsk 把 AI 入口放进你每天都会打开的*通知栏*。
+AI 不应该总藏在 App 里。NotiAsk 把 AI 入口放进你每天都会打开的通知栏：
 
 **下拉通知栏 → 提问 → 在通知栏查看回答。**
-
-[English](https://github.com/ChaoJueAMeng/NotiAsk/blob/main/README.en.md) · [功能特性](#-核心特性) · [快速开始](#-快速开始) · [服务商配置](#-服务商配置) · [隐私与安全](#-隐私与安全)
-
-</div>
-
-<!--
-  建议在发布前在此放入 10–20 秒演示 GIF：
-  下拉通知栏 → 输入问题 → 查看回答 → 截屏搜索。
-  示例：![NotiAsk demo](https://github.com/ChaoJueAMeng/NotiAsk/raw/main/docs/demo.gif)
--->
 
 ## 🎯 为什么选择 NotiAsk？
 
@@ -46,7 +32,7 @@ NotiAsk 的优势在于：
 - **提问后，AI 会在后台生成回答，你可以继续手头的事**
 - **回答完成后会发送通知，你可以随时在通知栏展开查看和复制**
 
-### 它不试图成为另一个聊天客户端，而是让 AI 在需要时像系统功能一样随手可用：更少的界面切换，更少的打断。
+> 它不试图成为另一个聊天客户端，而是让 AI 在需要时像系统功能一样随手可用：更少的界面切换，更少的打断。
 
 ## ✨ 核心特性
 
@@ -126,12 +112,6 @@ NotiAsk 采用**单轮问答**：每次提问独立发送，不会自动附带�
 
 **为什么重启后需要重新启用？** 为遵循 Android 的后台与前台服务限制，设备重启后需要手动重新启用。
 
-## 🤝 贡献
-
-欢迎提交 Issue、功能建议和 Pull Request。尤其欢迎真实设备上的通知兼容性反馈，以及更多 OpenAI-compatible 服务商的配置经验。
-
-如果 NotiAsk 对你有帮助，欢迎点一个 Star，让更多人发现这种更轻量的 AI 使用方式。
-
 ## 📄 许可证
 
-NotiAsk 采用 MIT 许可证
+NotiAsk 采用 MIT 许可证。

@@ -1,6 +1,6 @@
 ---
 title: meng-meter
-summary: Windows 轻量悬浮球。贴边收成内存柱条，悬停展开占用与整机上下行网速。
+summary: Windows 桌面轻量悬浮球，贴边收成内存柱条，鼠标悬停查看内存占用和实时网速。
 stack:
   - Rust
   - Tauri
@@ -9,10 +9,6 @@ href: https://github.com/ChaoJueAMeng/meng-meter/releases
 readme: https://github.com/ChaoJueAMeng/meng-meter/blob/master/README.md
 order: 3
 ---
-
-# Meng meter
-
-Windows 轻量悬浮球：贴边收成内存柱条，悬停展开圆环占用与整机上下行网速。
 
 ## 运行
 

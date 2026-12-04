@@ -1,6 +1,6 @@
 ---
 title: Loop Lab
-summary: 拆解 Coding Agent 的实现步骤，带一个可运行的迷你工作台。部署在 Cloudflare Workers 上。
+summary: 拆解 Coding Agent 的循环、工具调用与记忆机制，自带浏览器内的虚拟文件与终端工作台。
 stack:
   - TypeScript
   - Cloudflare Workers
@@ -9,17 +9,7 @@ readme: private
 order: 6
 ---
 
-# Loop Lab
-
 拆解 Cursor 这类 Coding Agent 是怎么做出来的：系统提示词、工具、多轮循环、分层记忆、上下文管理、安全边界。仓库里带一个可运行的迷你工作台——默认不需要 API Key。
-
-GitHub（Private）：**https://github.com/ChaoJueAMeng/dev-pilot**
-
-线上预览（Cloudflare Workers 免费 `workers.dev` 域名）：
-
-**https://dev-pilot.confusion-coconut.workers.dev**
-
-若第一次打开遇到挑战页或证书尚未就绪，稍等刷新即可。这是 Cloudflare 为 Agent 部署提供的临时账号；请在 60 分钟内打开对话里给出的认领链接，登录或注册 Cloudflare，把站点收到你自己的账号里，域名才会长期保留。
 
 ## 它演示什么
 

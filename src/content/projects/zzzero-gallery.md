@@ -1,6 +1,6 @@
 ---
 title: 绝区零画廊
-summary: 基于 Three.js 与 Cloudflare R2 的四角色 3D 动能圆柱画廊。支持 18 图滑动窗口贴图、运行时缩略与视频抽帧预览，点击进入沉浸式灯箱浏览。
+summary: 用 Three.js 做的《绝区零》角色 3D 旋转画廊，支持惯性拖拽、大图灯箱和视频预览。
 stack:
   - React
   - Three.js
@@ -11,8 +11,6 @@ href: https://zzz.icue.fyi
 readme: private
 order: 9
 ---
-
-# 绝区零画廊
 
 面向四位角色图库打造的 3D 动能圆柱画廊，将多组 Cloudflare R2 媒体资源接入 Three.js 旋转圆柱与深色灯箱舞台。支持 URL 查询参数直链同步（`?char=&img=`）、快捷键切换与桌面/移动端双端手势交互。
 

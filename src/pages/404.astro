@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { withBase } from '../lib/paths';
 ---
 
-<BaseLayout title="没有这一页" description="要找的页面不在。" noindex>
+<BaseLayout title="页面不存在" description="找不到你要访问的页面。" noindex>
 	<section class="empty-state-sheet paper-sheet">
 		<p class="journal-kicker">
 			<span class="kicker-stamp">404</span>
@@ -11,11 +11,11 @@ import { withBase } from '../lib/paths';
 			<span>PAGE NOT FOUND</span>
 		</p>
 		<h1 class="page-title">这一页还没写，或者搬家了。</h1>
-		<p class="page-desc">检查一下地址，或者直接从下面的入口回到实验室档案库。</p>
+		<p class="page-desc">检查一下链接，或者先回主页看看。</p>
 		<div class="hero-actions">
 			<a class="btn-primary" href={withBase('/')}>返回主页 →</a>
 			<a class="btn-paper" href={withBase('/projects')}>浏览作品</a>
-			<a class="btn-paper" href={withBase('/notes')}>阅读手记</a>
+			<a class="btn-paper" href={withBase('/notes')}>阅读笔记</a>
 		</div>
 	</section>
 </BaseLayout>

@@ -47,6 +47,19 @@ function formatStamp(iso?: string) {
 	}).format(date);
 }
 
+const REF_TYPE_LABELS: Record<string, string> = {
+	branch: '分支',
+	tag: '标签',
+	repository: '仓库',
+};
+
+const ACTION_LABELS: Record<string, string> = {
+	opened: '发起',
+	closed: '关闭',
+	reopened: '重开',
+	merged: '合并',
+};
+
 function label(event: GhEvent) {
 	const repo = event.repo?.name ?? 'GitHub';
 	switch (event.type) {
@@ -55,17 +68,26 @@ function label(event: GhEvent) {
 			return message ? `${repo}：${message}` : `推送到 ${repo}`;
 		}
 		case 'WatchEvent':
-			return `标星 ${repo}`;
+			return `Star 了 ${repo}`;
 		case 'ForkEvent':
-			return `Fork ${repo}`;
+			return `Fork 了 ${repo}`;
 		case 'ReleaseEvent':
 			return `发布 ${repo}`;
-		case 'CreateEvent':
-			return `创建${event.payload?.ref_type ?? '内容'} ${repo}`;
-		case 'PullRequestEvent':
-			return `${event.payload?.action ?? '更新'} PR · ${repo}`;
-		case 'IssuesEvent':
-			return `${event.payload?.action ?? '更新'} issue · ${repo}`;
+		case 'CreateEvent': {
+			const refType = event.payload?.ref_type;
+			const kind = (refType && REF_TYPE_LABELS[refType]) ?? '内容';
+			return `创建${kind} · ${repo}`;
+		}
+		case 'PullRequestEvent': {
+			const action = event.payload?.action;
+			const verb = (action && ACTION_LABELS[action]) ?? '更新';
+			return `${verb} PR · ${repo}`;
+		}
+		case 'IssuesEvent': {
+			const action = event.payload?.action;
+			const verb = (action && ACTION_LABELS[action]) ?? '更新';
+			return `${verb} Issue · ${repo}`;
+		}
 		default:
 			return `${(event.type ?? 'Event').replace(/Event$/, '')} · ${repo}`;
 	}

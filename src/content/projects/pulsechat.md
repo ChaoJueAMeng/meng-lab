@@ -1,6 +1,6 @@
 ---
 title: PulseChat
-summary: 实时聊天。Java 后端加 uni-app 客户端，接过语音和图像。
+summary: Spring Boot 后端配 uni-app 客户端的实时聊天应用，支持群聊、发图、撤回与 AI 流式对话。
 stack:
   - Java
   - Spring Boot
@@ -10,8 +10,6 @@ href: https://github.com/ChaoJueAMeng/PulseChat-App/releases
 readme: https://github.com/ChaoJueAMeng/PulseChat-App/blob/master/README.md
 order: 4
 ---
-
-# PulseChat App
 
 uni-app（Vue3）霓虹脉冲风格 Android 客户端。
 

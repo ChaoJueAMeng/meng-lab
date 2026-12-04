@@ -27,7 +27,9 @@ const dayLabels = ['6天前', '5天前', '4天前', '3天前', '前天', '昨天
 						<span class="now-dot" aria-hidden="true" />
 						正在研究
 					</span>
-					<span class="lab-focus-badge">{building.data.status}</span>
+					{!building.data.status.includes('实验') && (
+						<span class="lab-focus-badge">{building.data.status}</span>
+					)}
 				</div>
 				<strong class="lab-focus-title">
 					{building.data.title}
@@ -38,24 +40,24 @@ const dayLabels = ['6天前', '5天前', '4天前', '3天前', '前天', '昨天
 		)
 	}
 
-	<div class="lab-desk-stats" aria-label="实验室归档统计">
+	<div class="lab-desk-stats" aria-label="站点统计">
 		<a href={withBase('/projects')} class="lab-stat-item">
 			<span class="lab-stat-num">{projects.length}</span>
-			<span class="lab-stat-label">归档项目</span>
+			<span class="lab-stat-label">全部作品</span>
 		</a>
 		<a href={withBase('/projects?tag=已上线')} class="lab-stat-item">
 			<span class="lab-stat-num">{liveCount}</span>
-			<span class="lab-stat-label">线上运行</span>
+			<span class="lab-stat-label">已上线</span>
 		</a>
 		<a href={withBase('/notes')} class="lab-stat-item">
 			<span class="lab-stat-num">{notes.length}</span>
-			<span class="lab-stat-label">工程手记</span>
+			<span class="lab-stat-label">笔记</span>
 		</a>
 	</div>
 
 	<div class="lab-desk-activity">
 		<div class="lab-activity-head">
-			<span class="lab-activity-title">近 7 日公开提交</span>
+			<span class="lab-activity-title">近期 GitHub 动态</span>
 			<a href={GITHUB_URL} target="_blank" rel="noopener" class="lab-gh-link">
 				@ChaoJueAMeng ↗
 			</a>
@@ -66,7 +68,7 @@ const dayLabels = ['6天前', '5天前', '4天前', '3天前', '前天', '昨天
 					<span
 						class:list={['activity-cell', { 'is-on': count > 0 }]}
 						style={`--n:${Math.min(count, 4)}`}
-						title={`${dayLabels[idx]}：${count} 次公开事件`}
+						title={`${dayLabels[idx]}：${count} 次活动`}
 					/>
 				))
 			}
@@ -84,7 +86,7 @@ const dayLabels = ['6天前', '5天前', '4天前', '3天前', '前天', '昨天
 					))}
 				</ul>
 			) : (
-				<p class="widget-fallback">构建时离线，点击右上角查看 GitHub 最新提交。</p>
+				<p class="widget-fallback">暂时拉不到动态，可直接去 GitHub 查看。</p>
 			)
 		}
 	</div>

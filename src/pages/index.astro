@@ -19,20 +19,19 @@ const projects = allProjects.slice(0, 5);
 			<p class="journal-kicker">
 				<span class="kicker-stamp">MENG-LAB</span>
 				<span class="kicker-sep">/</span>
-				<span>阿萌的工程手记</span>
+				<span>个人项目与笔记</span>
 			</p>
 			<h1 class="hero-title">把做过的事记下来。</h1>
 			<p class="lede">
-				外卖系统、边缘 Web 应用、桌面悬浮工具、Coding Agent Runtime ——
-				把能跑起来的东西、做取舍的理由，以及当时怎么翻的车都记在这本手记里。
+				放着我做过的 Web 应用、桌面小工具和 Agent 实验，顺便记下开发时的取舍与踩过的坑。
 			</p>
 			<div class="hero-actions">
 				<a class="btn-primary" href={withBase('/projects')}>
-					浏览作品档案
+					浏览作品
 					<span aria-hidden="true">→</span>
 				</a>
 				<a class="btn-paper" href={withBase('/notes')}>
-					阅读工程手记
+					阅读笔记
 				</a>
 				<a class="btn-ghost" href={GITHUB_URL} target="_blank" rel="noopener">
 					GitHub ↗
@@ -49,7 +48,7 @@ const projects = allProjects.slice(0, 5);
 				<h2>精选作品</h2>
 			</div>
 			<a class="more-link" href={withBase('/projects')}>
-				全部 {allProjects.length} 个项目
+				全部 {allProjects.length} 个作品
 				<span class="arrow-cue" aria-hidden="true">→</span>
 			</a>
 		</div>
@@ -59,11 +58,11 @@ const projects = allProjects.slice(0, 5);
 	<section class="section" id="recent-notes">
 		<div class="section-head">
 			<div class="section-title-group">
-				<span class="section-index">02 / FIELD NOTES</span>
-				<h2>最近手记</h2>
+				<span class="section-index">02 / NOTES</span>
+				<h2>最近笔记</h2>
 			</div>
 			<a class="more-link" href={withBase('/notes')}>
-				全部 {allNotes.length} 篇手记
+				全部 {allNotes.length} 篇笔记
 				<span class="arrow-cue" aria-hidden="true">→</span>
 			</a>
 		</div>

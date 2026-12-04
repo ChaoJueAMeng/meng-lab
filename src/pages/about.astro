@@ -4,15 +4,15 @@ import { GITHUB_REPO, GITHUB_URL } from '../consts';
 import { withBase } from '../lib/paths';
 ---
 
-<BaseLayout title="关于" description="我是阿萌。这里记录做过的项目、技术选型，和当时怎么翻的车。">
+<BaseLayout title="关于" description="我是阿萌。这里放着我做过的项目和开发笔记。">
 	<header class="archive-header">
 		<p class="journal-kicker">
-			<span class="kicker-stamp">PROFILE · 03</span>
+			<span class="kicker-stamp">ABOUT · 03</span>
 			<span class="kicker-sep">/</span>
-			<span>ABOUT & COLOPHON</span>
+			<span>PROFILE</span>
 		</p>
-		<h1 class="page-title">关于阿萌与实验室</h1>
-		<p class="page-desc">相比只跑通一段演示 Demo，更在意东西上线、常驻或交付到真实场景后怎么稳住。</p>
+		<h1 class="page-title">关于</h1>
+		<p class="page-desc">把做过的项目、技术选型和开发笔记收在一个地方。</p>
 	</header>
 
 	<div class="about-grid">
@@ -23,33 +23,29 @@ import { withBase } from '../lib/paths';
 			</p>
 			<p>
 				<a href={withBase('/projects/cangqiong')}>苍穹外卖</a>、<a href={withBase('/projects/pulsechat')}>PulseChat</a>、<a href={withBase('/projects/english-daily-site')}>英语日课</a>{' '}和{' '}
-				<a href={withBase('/projects/zzzero-gallery')}>绝区零画廊</a> 已经实打实部署上线；
+				<a href={withBase('/projects/zzzero-gallery')}>绝区零画廊</a> 已经部署上线；
 				<a href={withBase('/projects/notiask')}>NotiAsk</a>、<a href={withBase('/projects/meng-meter')}>meng-meter</a>{' '}
-				和 <a href={withBase('/projects/m-harness')}>M-harness</a> 则是围绕自己日常痛点打磨的桌面、移动端与 Agent 工具。
+				和 <a href={withBase('/projects/m-harness')}>M-harness</a> 主要是平时自用和练手做的桌面、移动端与 Agent 工具。
 			</p>
 			<p>
-				主力最熟的是 <strong>Java / Spring</strong> 体系；Vue、JavaScript / TypeScript、Rust、Kotlin、C#
-				都在具体项目里落地过。建这个实验室，是为了把散落在各个仓库里的架构设计、配置边界和踩坑复盘收拢成册。
+				平时写得最多的是 <strong>Java / Spring</strong>，也在具体项目里用过 TypeScript、Vue、Rust、Kotlin 和 C#。
+				建这个站点，主要是把散落在各个仓库里的项目和开发笔记整理到一起。
 			</p>
 		</section>
 
 		<aside class="paper-sheet about-colophon">
-			<p class="sheet-kicker">COLOPHON · 本站铭牌</p>
+			<p class="sheet-kicker">SITE · 关于本站</p>
 			<dl class="colophon-list">
 				<div>
-					<dt>构建框架</dt>
-					<dd>Astro 静态生成 + ClientRouter 视图过渡</dd>
+					<dt>构建</dt>
+					<dd>Astro 静态生成</dd>
 				</div>
 				<div>
-					<dt>视觉风格</dt>
-					<dd>暖色宣纸底纹 · 陶土朱砂墨色 · 工程档案编号</dd>
+					<dt>部署</dt>
+					<dd>Cloudflare Workers / GitHub Pages</dd>
 				</div>
 				<div>
-					<dt>部署边缘</dt>
-					<dd>Cloudflare Workers Static Assets / GitHub Pages</dd>
-				</div>
-				<div>
-					<dt>站点仓库</dt>
+					<dt>仓库</dt>
 					<dd>
 						<a href={GITHUB_REPO} target="_blank" rel="noopener">ChaoJueAMeng/meng-lab ↗</a>
 					</dd>

@@ -39,7 +39,7 @@ const projectLinks = linkedProject ? getProjectLinks(linkedProject) : undefined;
 <BaseLayout title={note.data.title} description={note.data.description} readingProgress>
 	<nav class="breadcrumb" aria-label="面包屑">
 		<a href={withBase('/notes')}>
-			<span aria-hidden="true">←</span> 全部工程手记
+			<span aria-hidden="true">←</span> 全部笔记
 		</a>
 	</nav>
 
@@ -80,8 +80,8 @@ const projectLinks = linkedProject ? getProjectLinks(linkedProject) : undefined;
 
 	{
 		linkedProject && (
-			<section class="related-block" aria-label="关联项目档案">
-				<p class="related-heading">LINKED PROJECT · 本文关联作品</p>
+			<section class="related-block" aria-label="关联作品">
+				<p class="related-heading">PROJECT · 相关作品</p>
 				<div class="linked-project-card">
 					<div class="linked-project-main">
 						<div class="linked-project-top">
@@ -102,7 +102,7 @@ const projectLinks = linkedProject ? getProjectLinks(linkedProject) : undefined;
 					</div>
 					<div class="linked-project-actions">
 						<a class="btn-paper btn-sm" href={withBase(`/projects/${linkedProject.id}`)}>
-							查看作品档案 →
+							查看作品详情 →
 						</a>
 						{projectLinks?.primary && (
 							<a
@@ -125,7 +125,7 @@ const projectLinks = linkedProject ? getProjectLinks(linkedProject) : undefined;
 			<nav class="entry-pager" aria-label="相邻笔记导航">
 				{newer ? (
 					<a class="pager-card" href={withBase(`/notes/${newer.id}`)}>
-						<span class="pager-label">← 更新一篇</span>
+						<span class="pager-label">← 上一篇</span>
 						<strong>{newer.data.title}</strong>
 					</a>
 				) : (
@@ -133,7 +133,7 @@ const projectLinks = linkedProject ? getProjectLinks(linkedProject) : undefined;
 				)}
 				{older && (
 					<a class="pager-card is-next" href={withBase(`/notes/${older.id}`)}>
-						<span class="pager-label">更早一篇 →</span>
+						<span class="pager-label">下一篇 →</span>
 						<strong>{older.data.title}</strong>
 					</a>
 				)}

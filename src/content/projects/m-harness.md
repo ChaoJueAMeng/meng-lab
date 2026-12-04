@@ -1,6 +1,6 @@
 ---
 title: M-harness
-summary: 安全优先、可回滚的 Java Coding Agent Runtime。给 Agent 一个能执行、能撤回的边界。
+summary: 用 Java 写的本地 Coding Agent，改文件和跑命令前需经权限校验，并自动备份支持一键回滚。
 stack:
   - Java
   - Agent
@@ -9,8 +9,6 @@ href: https://github.com/ChaoJueAMeng/M-harness
 readme: https://github.com/ChaoJueAMeng/M-harness/blob/main/README.md
 order: 5
 ---
-
-# Meng Bot
 
 安全优先、可回滚、支持 OpenAI-compatible API 的本地 Coding Agent（当前版本 `0.1.0`）。
 

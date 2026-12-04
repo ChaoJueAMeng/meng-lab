@@ -22,17 +22,17 @@ const stackItems = [...tokenCounts.entries()]
 const filters = [...statusOrder, ...stackItems];
 ---
 
-<BaseLayout title="作品档案" description="已部署上线、公开开源或正在打磨的真实工程项目。">
+<BaseLayout title="作品" description="做过的 Web 应用、小工具和 Agent 实验项目。">
 	<header class="archive-header">
 		<p class="journal-kicker">
-			<span class="kicker-stamp">ARCHIVE · 01</span>
+			<span class="kicker-stamp">WORKS · 01</span>
 			<span class="kicker-sep">/</span>
 			<span>PROJECTS</span>
 		</p>
-		<h1 class="page-title">作品档案</h1>
-		<p class="page-desc">能访问、能安装的真实项目。虽然中间翻过不少车，但每个都跑通了闭环。</p>
+		<h1 class="page-title">作品</h1>
+		<p class="page-desc">做过的 Web 应用、小工具和 Agent 实验，可按状态或技术栈筛选。</p>
 
-		<div class="filter-bar" role="toolbar" aria-label="按状态或技术栈筛选项目" data-filter-root="projects">
+		<div class="filter-bar" role="toolbar" aria-label="按状态或技术栈筛选作品" data-filter-root="projects">
 			<button type="button" class="filter-pill is-active" data-filter-btn="" aria-pressed="true">
 				全部
 				<span class="filter-count">{projects.length}</span>
@@ -51,8 +51,8 @@ const filters = [...statusOrder, ...stackItems];
 	<div class="section archive-body" id="works" data-filter-scope="projects">
 		<ProjectList projects={projects} bento />
 		<div class="filter-empty" hidden>
-			<p>没有匹配当前筛选条件的项目。</p>
-			<button type="button" class="btn-paper" data-filter-reset>显示全部项目</button>
+			<p>没有匹配当前筛选条件的作品。</p>
+			<button type="button" class="btn-paper" data-filter-reset>显示全部作品</button>
 		</div>
 	</div>
 </BaseLayout>

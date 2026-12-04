@@ -1,6 +1,6 @@
 ---
 title: 苍穹外卖
-summary: Spring Boot 外卖系统。管理端、小程序、证书和上传目录都实打实运维过。
+summary: 基于 Spring Boot 和 uni-app 的外卖点餐系统，包含管理端、用户端与 AI 菜单推荐。
 stack:
   - Java
   - Spring Boot
@@ -11,8 +11,6 @@ readme: private
 order: 1
 featured: true
 ---
-
-# 苍穹外卖
 
 基于 Spring Boot 的外卖点餐系统后端，包含管理端与用户端（微信小程序）接口，支持订单管理、数据报表、WebSocket 催单，以及基于 LangChain4j 的 AI 智能菜单推荐。
 

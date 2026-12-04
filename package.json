@@ -2,7 +2,7 @@
   "name": "meng-lab",
   "type": "module",
   "version": "0.0.1",
-  "description": "阿萌的实验室：阿萌的工程手记",
+  "description": "阿萌的实验室：个人项目与开发笔记",
   "packageManager": "npm@10.9.2",
   "engines": {
     "node": ">=22.12.0",

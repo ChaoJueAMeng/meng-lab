@@ -40,7 +40,7 @@ const relatedNotes = allNotes.filter((n) => (n.data.project ?? n.id) === project
 <BaseLayout title={project.data.title} description={project.data.summary} readingProgress>
 	<nav class="breadcrumb" aria-label="面包屑">
 		<a href={withBase('/projects')}>
-			<span aria-hidden="true">←</span> 全部作品档案
+			<span aria-hidden="true">←</span> 全部作品
 		</a>
 	</nav>
 
@@ -54,10 +54,10 @@ const relatedNotes = allNotes.filter((n) => (n.data.project ?? n.id) === project
 			<span class="sheet-provenance">
 				{
 					readme === 'private'
-						? '私有仓库 · 档案摘录'
+						? '私有仓库'
 						: readme
-							? '开源仓库文档'
-							: '项目说明'
+							? '开源项目'
+							: '自用项目'
 				}
 			</span>
 		</div>
@@ -96,7 +96,7 @@ const relatedNotes = allNotes.filter((n) => (n.data.project ?? n.id) === project
 				{
 					readme && readme !== 'private' && !links.secondary && links.primary?.kind !== 'github' && (
 						<a class="btn-paper btn-sm" href={readme} target="_blank" rel="noopener">
-							原版 README ↗
+							GitHub README ↗
 						</a>
 					)
 				}
@@ -113,8 +113,8 @@ const relatedNotes = allNotes.filter((n) => (n.data.project ?? n.id) === project
 
 	{
 		relatedNotes.length > 0 && (
-			<section class="related-block" aria-label="关联工程手记">
-				<p class="related-heading">FIELD NOTES · 关联工程手记</p>
+			<section class="related-block" aria-label="相关笔记">
+				<p class="related-heading">NOTES · 相关笔记</p>
 				<div class="related-list">
 					{relatedNotes.map((note) => (
 						<a class="related-card" href={withBase(`/notes/${note.id}`)}>

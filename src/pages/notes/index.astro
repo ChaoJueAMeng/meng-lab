@@ -14,15 +14,15 @@ for (const note of notes) {
 const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh'));
 ---
 
-<BaseLayout title="工程手记" description="上线实录、Cloudflare、Coding Agent 边界与全栈踩坑记录。">
+<BaseLayout title="笔记" description="做项目时遇到的问题、取舍和复盘记录。">
 	<header class="archive-header">
 		<p class="journal-kicker">
-			<span class="kicker-stamp">JOURNAL · 02</span>
+			<span class="kicker-stamp">NOTES · 02</span>
 			<span class="kicker-sep">/</span>
-			<span>FIELD NOTES</span>
+			<span>JOURNAL</span>
 		</p>
-		<h1 class="page-title">工程手记</h1>
-		<p class="page-desc">记下做项目时撞上的真问题、取舍过程，以及事后回头看最值得留下来的一句话。</p>
+		<h1 class="page-title">笔记</h1>
+		<p class="page-desc">记下做项目时遇到的问题、取舍和复盘。</p>
 
 		{
 			tags.length > 0 && (
@@ -45,8 +45,8 @@ const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeC
 	<div class="section archive-body" id="recent-notes" data-filter-scope="notes">
 		<NoteList notes={notes} totalCount={notes.length} />
 		<div class="filter-empty" hidden>
-			<p>暂时没有该话题下的手记。</p>
-			<button type="button" class="btn-paper" data-filter-reset>显示全部手记</button>
+			<p>暂时没有该话题下的笔记。</p>
+			<button type="button" class="btn-paper" data-filter-reset>显示全部笔记</button>
 		</div>
 	</div>
 </BaseLayout>

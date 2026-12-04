@@ -80,7 +80,7 @@ export function getProjectLinks(project: CollectionEntry<'projects'>): {
 
 	if (href.includes('github.com') && href.includes('/releases')) {
 		const primary: ProjectLinkItem = {
-			label: '前往下载 / Releases',
+			label: '下载发行版',
 			shortLabel: '发行版',
 			url: href,
 			kind: 'release',
@@ -88,7 +88,7 @@ export function getProjectLinks(project: CollectionEntry<'projects'>): {
 		const secondary: ProjectLinkItem | undefined =
 			derivedRepo && derivedRepo !== href
 				? {
-						label: '查看 GitHub 源码',
+						label: '查看 GitHub 仓库',
 						shortLabel: 'GitHub',
 						url: derivedRepo,
 						kind: 'github',
@@ -110,14 +110,14 @@ export function getProjectLinks(project: CollectionEntry<'projects'>): {
 
 	return {
 		primary: {
-			label: '访问线上地址',
-			shortLabel: '线上访问',
+			label: '在线访问',
+			shortLabel: '在线访问',
 			url: href,
 			kind: 'live',
 		},
 		secondary: derivedRepo
 			? {
-					label: '查看 GitHub 源码',
+					label: '查看 GitHub 仓库',
 					shortLabel: 'GitHub',
 					url: derivedRepo,
 					kind: 'github',
